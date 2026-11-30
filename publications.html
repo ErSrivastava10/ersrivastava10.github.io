@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Publications | Your Name</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js"></script>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">Your Name</a>
+      <button class="nav-toggle" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+      <ul class="nav-links">
+        <li><a href="index.html">About</a></li>
+        <li><a class="active" href="publications.html">Publications</a></li>
+        <li><a href="repositories.html">Repositories</a></li>
+        <li><a href="assets/resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+        <li><button class="theme-toggle" aria-label="Toggle dark mode"><i class="fa-solid fa-circle-half-stroke"></i></button></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container">
+    <header class="page-header">
+      <h1>Publications</h1>
+      <p class="subtitle">Full list on <a href="https://scholar.google.com/citations?user=YOUR_ID">Google Scholar</a>.</p>
+    </header>
+
+    <h2 class="year-heading">2026</h2>
+    <ol class="pubs">
+      <li class="pub">
+        <span class="venue">CONF</span>
+        <div>
+          <div class="pub-title">Paper Title Goes Here</div>
+          <div class="pub-authors"><strong>Your Name</strong>, Co-author One, Co-author Two</div>
+          <div class="pub-venue"><em>Proceedings of the Conference (CONF 2026)</em></div>
+          <div class="pub-links">
+            <a href="#">PDF</a><a href="#">Code</a><button class="bib-toggle">Bib</button>
+          </div>
+          <pre class="bib">@inproceedings{yourname2026title,
+  title     = {Paper Title Goes Here},
+  author    = {Your Name and Co-author One and Co-author Two},
+  booktitle = {Proceedings of the Conference},
+  year      = {2026}
+}</pre>
+        </div>
+      </li>
+    </ol>
+
+    <h2 class="year-heading">2025</h2>
+    <ol class="pubs">
+      <li class="pub">
+        <span class="venue">JRNL</span>
+        <div>
+          <div class="pub-title">Another Paper Title</div>
+          <div class="pub-authors">Co-author One, <strong>Your Name</strong>, Advisor Name</div>
+          <div class="pub-venue"><em>Journal Name, Vol. X</em></div>
+          <div class="pub-links">
+            <a href="#">PDF</a><a href="#">Slides</a><button class="bib-toggle">Bib</button>
+          </div>
+          <pre class="bib">@article{yourname2025another,
+  title   = {Another Paper Title},
+  author  = {Co-author One and Your Name and Advisor Name},
+  journal = {Journal Name},
+  year    = {2025}
+}</pre>
+        </div>
+      </li>
+    </ol>
+  </main>
+
+  <footer class="footer">© <span class="year"></span> Your Name. Hosted on GitHub Pages.</footer>
+</body>
+</html>

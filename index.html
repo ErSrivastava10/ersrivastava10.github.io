@@ -1,143 +1,76 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Research Scholar - Sakshi Srivastava</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
-    <style>
-        body {
-            font-family: 'Poppins', sans-serif;
-            margin: 0;
-            padding: 0;
-            background: #ecf0f1;
-            color: #2c3e50;
-        }
-        header {
-            background: linear-gradient(135deg, #1abc9c, #3498db);
-            color: white;
-            text-align: center;
-            padding: 40px 20px;
-            font-size: 28px;
-            font-weight: 600;
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-        }
-        nav {
-            background: #3498db;
-            padding: 15px;
-            text-align: center;
-        }
-        nav a {
-            color: white;
-            text-decoration: none;
-            font-size: 18px;
-            margin: 0 15px;
-            font-weight: 500;
-        }
-        nav a:hover {
-            text-decoration: underline;
-        }
-        .container {
-            width: 85%;
-            margin: auto;
-            overflow: hidden;
-            padding: 20px;
-        }
-        .section {
-            background: white;
-            padding: 30px;
-            margin-bottom: 30px;
-            border-radius: 12px;
-            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
-            transition: transform 0.3s ease-in-out;
-        }
-        .section:hover {
-            transform: translateY(-5px);
-        }
-        h2 {
-            color: #1abc9c;
-            border-bottom: 3px solid #3498db;
-            display: inline-block;
-            padding-bottom: 5px;
-        }
-        ul {
-            list-style: none;
-            padding: 0;
-        }
-        ul li {
-            padding: 10px 0;
-            border-bottom: 1px solid #ddd;
-        }
-        .contact {
-            text-align: center;
-            padding: 15px;
-            background: linear-gradient(135deg, #3498db, #1abc9c);
-            color: white;
-            font-size: 18px;
-        }
-        .contact a {
-            color: #f1c40f;
-            font-weight: bold;
-            text-decoration: none;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name</title>
+  <meta name="description" content="Personal academic website of Your Name.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.4/css/academicons.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js"></script>
 </head>
 <body>
-    <header>
-        Research Scholar - Sakshi Srivastava
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">Your Name</a>
+      <button class="nav-toggle" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+      <ul class="nav-links">
+        <li><a class="active" href="index.html">About</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="repositories.html">Repositories</a></li>
+        <li><a href="assets/resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+        <li><button class="theme-toggle" aria-label="Toggle dark mode"><i class="fa-solid fa-circle-half-stroke"></i></button></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container">
+    <header class="page-header">
+      <h1>Your Name</h1>
+      <p class="subtitle">Your Position, <a href="https://example.org">Your Institution</a> (Your Group).</p>
     </header>
-    <nav>
-        <a href="#about">About</a>
-        <a href="#experience">Experience</a>
-        <a href="#education">Education</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#volunteer">Volunteer Experience</a>
-        <a href="#contact">Contact</a>
-    </nav>
-    <div class="container">
-        <div class="section" id="about">
-            <h2>About Me</h2>
-            <p>I am a Research Scholar at the Indian Institute of Technology Hyderabad. My research interests broadly lie at the intersection of networking, systems, and hardware.</p>
+
+    <section class="about">
+      <aside class="profile">
+        <img src="assets/img/profile.jpg" alt="Photo of Your Name">
+        <div class="social">
+          <a href="mailto:you@example.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+          <a href="https://scholar.google.com/citations?user=YOUR_ID" title="Google Scholar"><i class="ai ai-google-scholar"></i></a>
+          <a href="https://github.com/YOUR_GITHUB_USERNAME" title="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/YOUR_LINKEDIN" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
         </div>
-        <div class="section" id="experience">
-            <h2>Experience</h2>
-            <p><b>Research Scholar</b> at IIT Hyderabad (July 2023 - Present)</p>
-            <p><b>Project Intern</b> at C3i Hub IITK (July 2022 - July 2023)</p>
-            <p><b>Developer</b> at DizyPro Infotech (2018 - 2020)</p>
-        </div>
-        <div class="section" id="education">
-            <h2>Education</h2>
-            <p>Ph.D in Computer Science, IIT Hyderabad (2023 - Present)</p>
-            <p>M.Tech in Information Security, University of Hyderabad (2023) - CGPA: 9.13</p>
-            <p>B.Tech in Computer Science, Maharishi Dayanand University (2018) - 80%</p>
-        </div>
-        <div class="section" id="skills">
-            <h2>Skills</h2>
-            <p>Languages: C, C++, JAVA, Python, PHP, JavaScript</p>
-            <p>Tools: GIT, MySQL, VS Code, Pycharm, Latex</p>
-            <p>Security Tools: Kali Linux, Wireshark, Tor</p>
-        </div>
-        <div class="section" id="projects">
-            <h2>Projects</h2>
-            <p>Development of a Tracing Tool for Latency Observation in Cloud-Based Applications</p>
-            <p>Secure Data Computation and Sharing in IoT-Domain</p>
-            <p>Hierarchical Group based mutual authentication and key agreement in MTCD Devices</p>
-            <p>An efficient authentication and key management protocol for IoT enable devices</p>
-            <p>Role-based Access Management system for E-commerce website</p>
-            <p></p>
-        </div>
-        <div class="section" id="volunteer">
-            <h2>Volunteer Experience</h2>
-            <p>Ph.D. Student at ICDCN, IIT Hyderabad (Jan 2025)</p>
-            <p>Ph.D. Volunteer at ACM India-W Grad Cohort, IIT Hyderabad (July 2024)</p>
-            <p>ACM Winter School on Full-Stack Networking at IIIT Delhi</p>
-            <p>AWS summit 2022 Hyderabad</p>
-        </div>
-    </div>
-    <div class="contact" id="contact">
-        <p>Contact: <a href="mailto:cs23resch11003@iith.ac.in">cs23resch11003@iith.ac.in</a></p>
-    </div>
+      </aside>
+
+      <p>I am a <em>Your Position</em> at <a href="https://example.org">Your Institution</a>, working with
+        <a href="#">Collaborator Name</a> in the <a href="#">Your Group</a>, led by <a href="#">Group Lead</a>.</p>
+
+      <p>I received my Ph.D. and Master's degree from the <a href="#">Department of Your Field</a> at
+        <a href="#">Your University</a>, advised by <a href="#">Prof. Advisor Name</a>. I was part of the
+        <a href="#">Your Lab</a> group.</p>
+
+      <p>I received my B.Tech in Your Major from <a href="#">Your Undergrad University</a> in 20XX. Previously, I worked as
+        a Software Engineer at <a href="#">Company</a>, City.</p>
+
+      <h2>Research Interests</h2>
+      <p>My research lies at the intersection of <em>area one</em> and <em>area two</em>, with a focus on
+        describing the problems you work on in one or two sentences. Add what you aim to achieve and why it matters.</p>
+    </section>
+
+    <section>
+      <h2>Recent Activities</h2>
+      <table class="news">
+        <tr><th>Nov 15, 2026</th><td>Our paper <em>Paper Title</em> has been accepted at <a href="#">Conference 2026</a>! 🎉</td></tr>
+        <tr><th>Sep 01, 2026</th><td>Started as a Postdoctoral Researcher at <a href="#">Your Institution</a>.</td></tr>
+        <tr><th>May 22, 2026</th><td>Successfully defended my Ph.D. thesis! 🎉</td></tr>
+        <tr><th>Apr 28, 2026</th><td>Honored to receive the <em>Award Name</em> from Your University.</td></tr>
+        <tr><th>Apr 20, 2026</th><td>Selected for <a href="#">Event Name 2026</a>.</td></tr>
+      </table>
+    </section>
+  </main>
+
+  <footer class="footer">© <span class="year"></span> Your Name. Hosted on GitHub Pages.</footer>
 </body>
 </html>
