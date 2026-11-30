@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Your Name</title>
-  <meta name="description" content="Personal academic website of Your Name.">
+  <title>Sakshi Srivastava</title>
+  <meta name="description" content="Sakshi Srivastava, Ph.D. student at IIT Hyderabad working on distributed AI infrastructure, GPU systems and fault localization.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,300&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -15,12 +15,12 @@
 <body>
   <nav class="navbar">
     <div class="nav-inner">
-      <a class="brand" href="index.html">Your Name</a>
+      <a class="brand" href="index.html">Sakshi Srivastava</a>
       <button class="nav-toggle" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
       <ul class="nav-links">
         <li><a class="active" href="index.html">About</a></li>
         <li><a href="publications.html">Publications</a></li>
-        <li><a href="repositories.html">Repositories</a></li>
+        <li><a href="projects.html">Projects</a></li>
         <li><a href="assets/resume.pdf" target="_blank" rel="noopener">Resume</a></li>
         <li><button class="theme-toggle" aria-label="Toggle dark mode"><i class="fa-solid fa-circle-half-stroke"></i></button></li>
       </ul>
@@ -29,48 +29,59 @@
 
   <main class="container">
     <header class="page-header">
-      <h1>Your Name</h1>
-      <p class="subtitle">Your Position, <a href="https://example.org">Your Institution</a> (Your Group).</p>
+      <h1>Sakshi Srivastava</h1>
+      <p class="subtitle">Ph.D. Student, <a href="https://cse.iith.ac.in/">Department of Computer Science and Engineering</a>, <a href="https://www.iith.ac.in/">IIT Hyderabad</a>.</p>
     </header>
 
     <section class="about">
       <aside class="profile">
-        <img src="assets/img/profile.jpg" alt="Photo of Your Name">
+        <!-- Replace assets/img/profile.jpg with your photo (portrait, about 464×536 px). -->
+        <img src="assets/img/profile.jpg" alt="Photo of Sakshi Srivastava">
         <div class="social">
-          <a href="mailto:you@example.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
-          <a href="https://scholar.google.com/citations?user=YOUR_ID" title="Google Scholar"><i class="ai ai-google-scholar"></i></a>
-          <a href="https://github.com/YOUR_GITHUB_USERNAME" title="GitHub"><i class="fa-brands fa-github"></i></a>
-          <a href="https://www.linkedin.com/in/YOUR_LINKEDIN" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="mailto:cs23resch11003@iith.ac.in" title="Email"><i class="fa-solid fa-envelope"></i></a>
+          <a href="https://www.linkedin.com/in/sakshi-srivastava-7220a6238/" title="LinkedIn" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i></a>
+          <!-- TODO: to show Google Scholar or GitHub, fill in the link and uncomment the line.
+          <a href="https://scholar.google.com/citations?user=YOUR_ID" title="Google Scholar" target="_blank" rel="noopener"><i class="ai ai-google-scholar"></i></a>
+          <a href="https://github.com/YOUR_GITHUB_USERNAME" title="GitHub" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i></a>
+          -->
         </div>
       </aside>
 
-      <p>I am a <em>Your Position</em> at <a href="https://example.org">Your Institution</a>, working with
-        <a href="#">Collaborator Name</a> in the <a href="#">Your Group</a>, led by <a href="#">Group Lead</a>.</p>
+      <p>I am a Ph.D. student in the <a href="https://cse.iith.ac.in/">Department of Computer Science and Engineering</a>
+        at <a href="https://www.iith.ac.in/">IIT Hyderabad</a> (since 2023). My doctoral work focuses on detecting and
+        localizing fail-slow faults in distributed AI training across heterogeneous GPU systems.</p>
 
-      <p>I received my Ph.D. and Master's degree from the <a href="#">Department of Your Field</a> at
-        <a href="#">Your University</a>, advised by <a href="#">Prof. Advisor Name</a>. I was part of the
-        <a href="#">Your Lab</a> group.</p>
+      <p>In 2025 I was a Research Intern at <a href="https://www.marvell.com/">Marvell Technology</a>, where I studied
+        performance bottlenecks in memory-bound Deep Learning Recommendation Models, and an intern at Mondee, where I
+        built agentic travel-planning workflows with LangGraph.</p>
 
-      <p>I received my B.Tech in Your Major from <a href="#">Your Undergrad University</a> in 20XX. Previously, I worked as
-        a Software Engineer at <a href="#">Company</a>, City.</p>
+      <p>I received my M.Tech. in Information Security from the <a href="https://uohyd.ac.in/">University of Hyderabad</a>
+        in 2023 and my B.Tech. in Computer Science and Engineering from Maharishi Dayanand University (Delhi Technical
+        Campus), Rohtak, in 2017. Before that I was a Project Intern at the <a href="https://c3ihub.iitk.ac.in/">C3i Hub, IIT Kanpur</a>,
+        working on lightweight key management for Industrial Control Systems, and a Full-Stack Developer at DizyPro Infotech.</p>
 
       <h2>Research Interests</h2>
-      <p>My research lies at the intersection of <em>area one</em> and <em>area two</em>, with a focus on
-        describing the problems you work on in one or two sentences. Add what you aim to achieve and why it matters.</p>
+      <p>My research lies at the intersection of <em>distributed AI infrastructure</em> and <em>GPU systems</em>, with a
+        focus on performance modeling and diagnosis for large-scale AI training. I work on dependency-aware fault
+        localization: telling apart the component where a slowdown starts from the components that only show its
+        downstream symptoms, so that failures in large training clusters can be found quickly and cheaply, with
+        minimal overhead on the training job itself.</p>
     </section>
 
     <section>
       <h2>Recent Activities</h2>
       <table class="news">
-        <tr><th>Nov 15, 2026</th><td>Our paper <em>Paper Title</em> has been accepted at <a href="#">Conference 2026</a>! 🎉</td></tr>
-        <tr><th>Sep 01, 2026</th><td>Started as a Postdoctoral Researcher at <a href="#">Your Institution</a>.</td></tr>
-        <tr><th>May 22, 2026</th><td>Successfully defended my Ph.D. thesis! 🎉</td></tr>
-        <tr><th>Apr 28, 2026</th><td>Honored to receive the <em>Award Name</em> from Your University.</td></tr>
-        <tr><th>Apr 20, 2026</th><td>Selected for <a href="#">Event Name 2026</a>.</td></tr>
+        <tr><th>2026</th><td>Our paper <em>Dependency-Aware Fault Localization in Distributed AI Training Systems</em> is under review at <a href="https://www.sigmetrics.org/">ACM SIGMETRICS 2027</a>.</td></tr>
+        <tr><th>Sep 2025</th><td>Joined Mondee as an intern, building agentic workflows with LangGraph.</td></tr>
+        <tr><th>2025</th><td>Our paper <em>Performance Analysis of Memory-Bound Deep Learning Recommendation Models</em> was published at <a href="https://hipc.org/">IEEE HiPCW 2025</a>! 🎉</td></tr>
+        <tr><th>May 2025</th><td>Started a research internship at <a href="https://www.marvell.com/">Marvell Technology</a>.</td></tr>
+        <tr><th>2025</th><td>Attended the <a href="https://www.icdcn.org/">International Conference on Distributed Computing and Networking (ICDCN)</a> at IIT Hyderabad.</td></tr>
+        <tr><th>2024</th><td>Attended the ACM India-W Grad Cohort at IIT Hyderabad.</td></tr>
+        <tr><th>2023</th><td>Started my Ph.D. at IIT Hyderabad, and attended the ACM Winter School on Full-Stack Networking at IIIT Delhi.</td></tr>
       </table>
     </section>
   </main>
 
-  <footer class="footer">© <span class="year"></span> Your Name. Hosted on GitHub Pages.</footer>
+  <footer class="footer">© <span class="year"></span> Sakshi Srivastava. Hosted on GitHub Pages.</footer>
 </body>
 </html>
