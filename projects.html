@@ -51,17 +51,6 @@
       <p class="meta">Ph.D. research · IIT Hyderabad · 2023 – present</p>
       <p>A lightweight framework that detects and localizes fail-slow faults in distributed AI training across
       heterogeneous GPU systems.</p>
-      <ul>
-        <li>Combines CUSUM-based degradation detection with temporal anomaly analysis to tell fault-origin
-        components apart from downstream components that only show propagated symptoms.</li>
-        <li>Builds weighted provenance graphs that capture component dependencies and quantify how a fault's
-        effects propagate within temporal lag windows.</li>
-        <li>Evaluated during Llama-3-8B fine-tuning with PyTorch DDP on four nodes with heterogeneous GPUs
-        (2× RTX A5000, RTX 4500 Ada Generation, RTX PRO 4000 Blackwell).</li>
-        <li>Localized 9 of 9 fault events across CPU contention, GPU thermal throttling and PCIe bottlenecks,
-        adding 0.90% to training runtime.</li>
-      </ul>
-      <p class="links"><a href="publications.html">Paper (under review)</a></p>
       <p class="tags">PyTorch DDP · CUDA · NCCL · GPU systems · fault diagnosis</p>
     </div>
 
